@@ -1,3 +1,5 @@
+> **This project is no longer maintained.** This repository is archived and read-only. The Foundation project continues as [Yeti](https://github.com/foundation/yeti), [Inky](https://github.com/foundation/inky) and [Proton](https://github.com/foundation/proton).
+
 # Foundation Customizer
 
 This is the [Foundation Customizer](https://foundation.zurb.com/sites/download.html/), a frontend for the custom zip creator for Foundation 6 by [ZURB](http://zurb.com).
